@@ -9,7 +9,10 @@ public class Desktop extends Ordenador implements ConectorVideo,ConectorAudio{
     private String conectorVideo;
     private String conectorAudio;
 
-    public Desktop(String codigo, String nombre, String marca, String modelo, String CPU, String memoriaRam, String arquitectura, String sistemaOperativo,String conectorVideo,String conectorAudio) {
+    public Desktop() {
+    }
+
+    public Desktop(String codigo, String nombre, String marca, String modelo, String CPU, String memoriaRam, String arquitectura, String sistemaOperativo,String PlacaBase,String conectorVideo,String conectorAudio) {
         super(codigo, nombre, marca, modelo, CPU, memoriaRam, arquitectura, sistemaOperativo);
         this.PlacaBase=PlacaBase;
         this.conectorAudio=conectorAudio;

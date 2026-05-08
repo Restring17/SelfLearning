@@ -11,6 +11,9 @@ public class Cocina extends Electrodomestico {
         this.hornillas=hornillas;
     }
 
+    public Cocina() {
+    }
+    
     public int getHornillas() {
         return hornillas;
     }

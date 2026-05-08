@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Calculator</title>
+    <style>
+      .calculator {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .output {
+        font-size: 36px;
+        margin: 16px 0;
+      }
+      .keypad {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-gap: 8px;
+        padding: 16px;
+        width: 340px;
+      }
+      .keypad button {
+        font-size: 24px;
+        width: 70px;
+        height: 70px;
+        border-radius: 35px;
+        background-color: white;
+        border: 1px solid gray;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</li>
+        <li><a href="description.html">Descripcion</li>
+        <li><a href="Creditos.html">Creditos</li>
+        <li><a href="Calculator.html">Calculadora</li>
+      </ul>
+    </nav>
+  </header>
+    </div>
+    <div class="calculator">
+      <div class="output">0</div>
+      <div class="keypad">
+        <button id="clear">AC</button>
+        <button id="divide">/</button>
+        <button id="multiply">x</button>
+        <button id="seven">7</button>
+        <button id="eight">8</button>
+        <button id="nine">9</button>
+        <button id="subtract">-</button>
+        <button id="four">4</button>
+        <button id="five">5</button>
+        <button id="six">6</button>
+        <button id="add">+</button>
+        <button id="one">1</button>
+        <button id="two">2</button>
+        <button id="three">3</button>
+        <button id="equals">=</button>
+        <button id="zero">0</button>
+        <button id="decimal">.</button>
+      </div>
+    </div>
+    <script>
+      const output = document.querySelector(".output");
+      const buttons = document.querySelectorAll(".keypad button");
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          let value = button.innerHTML;
+          if (value === "x") value = "*";
+          if (value === "AC") {
+            output.innerHTML = "0";
+            return;
+          }
+          if (value === "=") {
+            output.innerHTML = eval(output.innerHTML);
+            return;
+          }
+          if (output.innerHTML === "0") {
+            output.innerHTML = value;
+          } else {
+            output.innerHTML += value;
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

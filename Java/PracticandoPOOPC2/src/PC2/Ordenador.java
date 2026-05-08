@@ -10,6 +10,9 @@ public abstract class Ordenador extends Producto {
     private String arquitectura="64 bits";
     private String sistemaOperativo="Windows 11";
 
+    public Ordenador() {
+    }
+
     public Ordenador(String codigo,String nombre,String marca,String modelo,String CPU, String memoriaRam,String arquitectura,String sistemaOperativo) {
         super(codigo,nombre,marca,modelo);
         this.CPU = CPU;

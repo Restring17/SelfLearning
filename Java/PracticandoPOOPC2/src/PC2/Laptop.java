@@ -13,6 +13,9 @@ public class Laptop extends Ordenador{
         this.tiempoBateria=tiempoBateria;
     }
 
+    Laptop() {
+    }
+
     public String getResolucion() {
         return resolucion;
     }

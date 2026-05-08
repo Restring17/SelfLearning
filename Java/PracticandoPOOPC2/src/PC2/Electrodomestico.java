@@ -8,6 +8,9 @@ public abstract class Electrodomestico extends Producto{
     private String SystemControl;
     private String ClaseEficienciaEnergia;
 
+    public Electrodomestico() {
+    }
+
     public Electrodomestico(String codigo,String nombre,String marca,String modelo,String SystemControl, String ClaseEficienciaEnergia) {
         super(codigo,nombre,marca,modelo);
         this.SystemControl = SystemControl;

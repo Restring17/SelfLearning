@@ -1,0 +1,106 @@
+package PC2;
+
+/**
+ *
+ * @author ADRIAN JOSE FELIX RAMIREZ RIVERA
+ */
+public class Ejecutar {
+    public static void main(String[] args) {
+        Laptop laptop=new Laptop();
+        System.out.println("----------Laptop------------");
+        laptop.setCodigo("L001");
+        laptop.setNombre("Laptop Toshiba Gaming");
+        laptop.setMarca("Toshiba");
+        laptop.setModelo("HGIQP123");
+        laptop.setPrecio(3500);
+        laptop.setStock(5);
+        laptop.setCPU("Intel i9 11va gen");
+        laptop.setMemoriaRam("12gbs Ram DDR5");
+        laptop.setGPU("RTX 4090ti");
+        laptop.setFuente("ATX 500W");
+        laptop.setResolucion("1980x1080");
+        laptop.setTiempoBateria("12hrs");
+        laptop.setAlmacenamiento("SSD Kingston 240 gbs");
+        laptop.ensamblar();
+        laptop.apagar();
+        laptop.encender();
+        laptop.gestionarCPU();
+        laptop.gestionarRAM();
+        laptop.gestionarAlmacenamiento();
+        laptop.gestionarGPU();
+        laptop.gestionarFuente();
+        laptop.reportarInfo();
+        laptop.testear();
+        laptop.apagar();
+        laptop.reservar();
+        laptop.almacenar();
+        System.out.println("===========================================");
+        System.out.println("----------Desktop------------");
+        Desktop desktop=new Desktop();
+        desktop.setCodigo("D001");
+        desktop.setNombre("Desktop Oficina UTP");
+        desktop.setMarca("HP");
+        desktop.setModelo("HP1891283");
+        desktop.setPrecio(6300);
+        desktop.setStock(2);
+        desktop.setCPU("Intel Celeron");
+        desktop.setMemoriaRam("12 GBs DDR3");
+        desktop.setGPU("RX 6600 XT");
+        desktop.setFuente("Seasonic 600W");
+        desktop.setPlacaBase("Asus BMZ1200");
+        desktop.setConectorVideo("HDMI 2.0");
+        desktop.setConectorAudio("Jack 3.5mm");
+        desktop.setAlmacenamiento("M.2 SSD 1Tb ");
+        desktop.ensamblar();
+        desktop.apagar();
+        desktop.encender();
+        desktop.gestionarCPU();
+        desktop.gestionarRAM();
+        desktop.gestionarGPU();
+        desktop.gestionarFuente();
+        desktop.reportarInfo();
+        desktop.gestionarAlmacenamiento();
+        desktop.testear();
+        desktop.apagar();
+        desktop.reservar();
+        desktop.almacenar();
+        System.out.println("===========================================");
+        System.out.println("----------Lavadora------------");
+        Lavadora lavadora=new Lavadora();
+        lavadora.setCodigo("L001");
+        lavadora.setNombre("Lavadora de casa");
+        lavadora.setMarca("LG");
+        lavadora.setModelo("L0123GHA");
+        lavadora.setSystemControl("Control Remoto");
+        lavadora.setClaseEficienciaEnergia("A++");
+        lavadora.setCapacidad(30);
+        lavadora.apagar();
+        lavadora.encender();
+        lavadora.gestionarClaseEficienciaEnergia();
+        lavadora.gestionarSystemControl();
+        lavadora.reportarInfo();
+        lavadora.testear();
+        lavadora.apagar();
+        lavadora.reservar();
+        lavadora.almacenar();
+        System.out.println("===========================================");
+        System.out.println("----------Cocina------------");
+        Cocina cocina=new Cocina();
+        cocina.setCodigo("I001");
+        cocina.setNombre("Cocina Electrica");
+        cocina.setMarca("Indurama");
+        cocina.setModelo("I123IAJ");
+        cocina.setSystemControl("Control Android");
+        cocina.setClaseEficienciaEnergia("B++");
+        cocina.setHornillas(6);
+        cocina.apagar();
+        cocina.encender();
+        cocina.gestionarClaseEficienciaEnergia();
+        cocina.gestionarSystemControl();
+        cocina.reportarInfo();
+        cocina.testear();
+        cocina.apagar();
+        cocina.reservar();
+        cocina.almacenar();
+    }
+}

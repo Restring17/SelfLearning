@@ -10,6 +10,9 @@ public abstract class Producto implements ProductoElectronico{
     private String marca;
     private String modelo;
 
+    public Producto() {
+    }
+
     public Producto(String codigo, String nombre, String marca, String modelo) {
         this.codigo = codigo;
         this.nombre = nombre;

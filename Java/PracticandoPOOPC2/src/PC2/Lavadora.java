@@ -11,6 +11,9 @@ public class Lavadora extends Electrodomestico{
         this.capacidad=capacidad;
     }
 
+    public Lavadora() {
+    }
+
     public int getCapacidad() {
         return capacidad;
     }

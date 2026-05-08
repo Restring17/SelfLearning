@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <title>HTML5 - Formulario de contacto</title>
+    <link rel="stylesheet" href="css/forms.css" />
+</head>
+
+<body>
+    <section id="main-content">
+        <article id="form-content">
+            <form class="contact_form" action="#" method="post" name="contact_form">
+                <ul>
+                    <li>
+                        <h2>Contáctanos</h2>
+                        <span class="required_notification">* Indica que el campo es
+                            obligatorio</span>
+                    </li>
+                    <li>
+                        <label for="name">Nombre:</label>
+                        <input type="text" placeholder="John Doe" required />
+                        <span class="form_hint">Formato aceptado "Juan Pérez"</span>
+                    </li>
+                    <li>
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" name="email" placeholder="john_doe@example.com" required />
+                        <span class="form_hint">Formato aceptado "name@something.com"</span>
+                    </li>
+                    <li>
+                        <label for="website">Sitio web:</label>
+                        <input type="url" name="website" placeholder="http://johndoe.com" required
+                            pattern="(http|https)://.+" />
+                        <span class="form_hint">Formato aceptado "http://someaddress.com"</span>
+                    </li>
+                    <li>
+                        <label for="message">Mensaje:</label>
+                        <textarea name="message" cols="40" rows="6" required></textarea>
+                    </li>
+                    <li>
+                        <button class="submit" type="submit">Registrar</button>
+                    </li>
+                </ul>
+            </form>
+        </article>
+    </section>
+</body>
+
+</html>

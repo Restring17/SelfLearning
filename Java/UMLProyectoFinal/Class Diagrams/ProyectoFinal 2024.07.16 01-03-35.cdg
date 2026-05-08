@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ClassDiagram name="ProyectoFinal">
+  <ClassDiagramComponents>
+    <Class name="OpcionCalculoFechaAtencion" package="Controlador" visibility="public" xPosition="1820.0" yPosition="20.0">
+      <Fields>
+        <Field name="busqueda" type="ModeloBusqueda" visibility="private" isFinal="true"/>
+        <Field name="vista" type="VistaBusqueda" visibility="private" isFinal="true"/>
+      </Fields>
+      <Constructors>
+        <Constructor visibility="public">
+          <Argument type="ModeloBusqueda" name="busqueda"/>
+          <Argument type="VistaBusqueda" name="vista"/>
+        </Constructor>
+      </Constructors>
+      <Methods>
+        <Method name="ejecutar" returnType="void" visibility="public"/>
+      </Methods>
+    </Class>
+    <Class name="OpcionInformacionPaciente" package="Controlador" visibility="public" xPosition="2120.0" yPosition="20.0">
+      <Fields>
+        <Field name="busqueda" type="ModeloBusqueda" visibility="private" isFinal="true"/>
+        <Field name="vista" type="VistaBusqueda" visibility="private" isFinal="true"/>
+      </Fields>
+      <Constructors>
+        <Constructor visibility="public">
+          <Argument type="ModeloBusqueda" name="busqueda"/>
+          <Argument type="VistaBusqueda" name="vista"/>
+        </Constructor>
+      </Constructors>
+      <Methods>
+        <Method name="ejecutar" returnType="void" visibility="public"/>
+      </Methods>
+    </Class>
+    <Class name="ReportePROY" package="Main" visibility="public" xPosition="20.0" yPosition="420.0">
+      <Fields/>
+      <Constructors/>
+      <Methods>
+        <Method name="main" returnType="void" visibility="public" isStatic="true">
+          <Argument type="String[]" name="args"/>
+        </Method>
+      </Methods>
+    </Class>
+  </ClassDiagramComponents>
+  <ClassDiagramRelations/>
+</ClassDiagram>
